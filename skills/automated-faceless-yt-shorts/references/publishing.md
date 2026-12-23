@@ -41,7 +41,7 @@ This footage is Roblox-*style*, built in code. It is not recorded in Roblox and 
 
 Exactly **10**, all lowercase, on the last line:
 
-1. Five fixed ones: `#roblox #robloxvideo #robloxedit #short #shorts`
+1. Five fixed ones for a block-character story: `#roblox #robloxvideo #robloxedit #short #shorts`. For space, science, paper or any other kind, keep only `#short #shorts` and add three more about the topic
 2. Five about **this** video, strongest first. Pick from:
 
 | Kind of story | Options |
@@ -53,7 +53,7 @@ Exactly **10**, all lowercase, on the last line:
 
 Use the name of a game, sport, show or star only when the video is really about it. YouTube treats misleading hashtags as spam, and ignores all of them on a video with more than 60.
 
-`tags` field (without #): roblox, roblox video, roblox edit, roblox story, roblox animation, shorts, animated story, plus the channel name and one or two topic words.
+`tags` field (without #) for a block-character story: roblox, roblox video, roblox edit, roblox story, roblox animation, shorts, animated story, plus the channel name and one or two topic words. For other kinds, leave out the Roblox ones.
 
 ## 5. Made for kids: decide for every video
 

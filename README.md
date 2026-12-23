@@ -77,7 +77,7 @@ There are also recipes for history, product shots, size comparisons and satisfyi
 |---|---|---|---|
 | [Claude Code](https://claude.com/claude-code) | Runs the skill | `claude --version` | See the link |
 | [Node](https://nodejs.org) 22 or newer | Draws the frames | `node --version` | `winget install OpenJS.NodeJS.LTS` |
-| [Python](https://python.org) **3.10 to 3.13** | Voice and music. The voice package does not support 3.14 yet | `python --version` | `winget install Python.Python.3.13` |
+| [Python](https://python.org) **3.11 to 3.13** | Voice and music. The voice package does not support 3.14 yet | `python --version` | `winget install Python.Python.3.13` |
 | [ffmpeg](https://ffmpeg.org) | Builds the video file | `ffmpeg -version` | `winget install Gyan.FFmpeg` |
 | Google Chrome | The 3D world runs inside it, hidden | Open it once | `winget install Google.Chrome` |
 | About 1.1 GB of disk | Voice 354 MB, Whisper about 465 MB, Python packages about 300 MB | | |
@@ -316,7 +316,7 @@ The finished file is 1080 x 1920, H.264 with AAC sound, 24 MB. A video costs not
 
 | You see | Do this |
 |---|---|
-| `pip` finds no version of `kokoro-onnx` | Your Python is too new or too old. Use 3.10 to 3.13 |
+| `pip` finds no version of `kokoro-onnx` | Your Python is too new or too old. Use 3.11 to 3.13 |
 | `Chrome not found` | Set `CHROME` to the full path of the Chrome program |
 | `kokoro-v1.0.onnx not found` | Download the two voice files (see [Install](#install)), or set `KOKORO_DIR` |
 | `no words.json yet, so the timings are a guess` | Normal before the voice exists. Run `voice.py` before the final video |

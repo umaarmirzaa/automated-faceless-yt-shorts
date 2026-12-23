@@ -31,7 +31,7 @@ The bundled engine is in `studio/`. The details are in `references/`; read each 
 ## Setup (once)
 
 1. Copy `studio/` into the user's own project folder and work there. Never build inside the installed skill: an update would overwrite the work.
-2. Needs Node 22+, Python 3.10 to 3.13 (the voice package does not support 3.14 yet), ffmpeg on PATH, Google Chrome, and `pip install kokoro-onnx faster-whisper soundfile numpy`.
+2. Needs Node 22+, Python 3.11 to 3.13 (the voice package does not support 3.14 yet), ffmpeg on PATH, Google Chrome, and `pip install kokoro-onnx faster-whisper soundfile numpy`.
 3. Two voice model files go in `~/.cache/kokoro` (or set `KOKORO_DIR`). The README has the download commands. Ask before downloading.
 4. Change `@yourchannel` in `index.html` to the user's handle.
 5. Prove the setup: `node render.mjs 1 check`, then `node render.mjs 1 sheet`, and look at `out/s01/contact.jpg`. The worked example ships with its word timings, so this runs before the voice is installed.
