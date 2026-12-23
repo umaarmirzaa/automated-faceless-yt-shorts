@@ -1,0 +1,14 @@
+{
+  "name": "automated-faceless-yt-shorts",
+  "owner": {
+    "name": "umaarmirzaa",
+    "url": "https://github.com/umaarmirzaa"
+  },
+  "plugins": [
+    {
+      "name": "automated-faceless-yt-shorts",
+      "source": "./",
+      "description": "Turn one idea into an upload-ready vertical short, drawn by code: script, camera, characters, colour, a free local AI voice, captions, music, checks and publishing. Roblox-style block-character stories, plus space, science, paper cut-out, neon and more."
+    }
+  ]
+}

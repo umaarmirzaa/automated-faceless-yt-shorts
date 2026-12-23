@@ -1,0 +1,37 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:,">
+<!-- the vendored post-processing addons (vendor/jsm) import 'three'; same URL as kit.js uses, so one THREE instance -->
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+<style>
+  html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #000; }
+  #stage canvas { display: block; filter: saturate(1.14) contrast(1.06); }
+  /* soft vignette */
+  #vig { position: absolute; inset: 0; pointer-events: none; z-index: 1; background: radial-gradient(ellipse 75% 62% at 50% 46%, rgba(0,0,0,0) 52%, rgba(10,5,20,0.42) 100%); }
+  /* one lowercase word at a time, white with a black outline, inside the title-safe box */
+  #cap { position: absolute; left: 108px; right: 108px; top: 1200px; text-align: center;
+         font: 900 138px/1 'Arial Black', 'Segoe UI Black', sans-serif; color: #fff;
+         -webkit-text-stroke: 20px #000; paint-order: stroke fill; transform-origin: 50% 60%; white-space: nowrap; }
+  /* channel watermark (change the handle in #wm below): small, faint, top-left, clear of the Shorts buttons and the bottom text */
+  #wm { position: absolute; left: 30px; top: 150px; font: 700 34px/1 'Arial', sans-serif; letter-spacing: 1px; color: rgba(255,255,255,0.42); text-shadow: 0 0 6px rgba(0,0,0,0.55), 0 0 2px rgba(0,0,0,0.6); pointer-events: none; z-index: 3; }
+  #label { position: absolute; left: 24px; top: 24px; font: 700 64px monospace; color: #ff0;
+           -webkit-text-stroke: 8px #000; paint-order: stroke fill; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="vig"></div>
+<div id="bubble" style="position:absolute;inset:0;pointer-events:none;z-index:1"></div><!-- thought bubbles / phone cut-ins, empty unless a shot sets .bubble or .phone -->
+<div id="cap"></div>
+<div id="label"></div>
+<div id="wm">@yourchannel</div>
+<script>
+  // index.html?s=01 loads out/s01/timeline.js and s01.js
+  window.SHORT = (new URLSearchParams(location.search).get('s') || '01').padStart(2, '0');
+  document.write(`<script src="out/s${window.SHORT}/timeline.js"><\/script>`);
+</script>
+<script type="module">import(`./s${window.SHORT}.js`);</script>
+</body>
+</html>

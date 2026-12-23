@@ -1,0 +1,5 @@
+__pycache__/
+skills/*/studio/out/*
+!skills/*/studio/out/s01/
+skills/*/studio/out/s01/*
+!skills/*/studio/out/s01/words.json
